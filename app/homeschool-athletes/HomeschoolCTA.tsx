@@ -33,7 +33,7 @@ export default function HomeschoolCTA() {
           <div className="flex flex-wrap justify-center gap-4 mb-12">
             <a href="tel:+14075190984" className="btn btn-homeschool">
               <Phone size={18} />
-              Call (407) 519-0984
+              Call (689) 209-3956
             </a>
             <a
               href="mailto:LarryGrayson@gfmtf.com?subject=Homeschool%20Training%20Inquiry"
@@ -53,7 +53,7 @@ export default function HomeschoolCTA() {
                 href="tel:+14075190984"
                 className="text-lg font-semibold text-ink hover:text-homeschool transition-colors mono"
               >
-                (407) 519-0984
+                (689) 209-3956
               </a>
             </div>
             <div className="text-center">

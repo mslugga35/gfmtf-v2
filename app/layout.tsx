@@ -96,7 +96,7 @@ const jsonLd = {
       description:
         "Elite baseball and softball training facility specializing in homeschool athlete development, private lessons, and academy programs in Central Florida.",
       url: "https://gfmtraining.com",
-      telephone: "+1-407-519-0984",
+      telephone: "+1-689-209-3956",
       email: "LarryGrayson@gfmtf.com",
       address: {
         "@type": "PostalAddress",
@@ -143,7 +143,7 @@ const jsonLd = {
       description:
         "Baseball and softball training for homeschool students, Florida Virtual School athletes, and travel ball players.",
       url: "https://gfmtraining.com",
-      telephone: "+1-407-519-0984",
+      telephone: "+1-689-209-3956",
       address: {
         "@type": "PostalAddress",
         // TODO: Add streetAddress if the facility address is public-facing
@@ -308,7 +308,7 @@ const jsonLd = {
           name: "How do I schedule training at GFM Training Academy?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Contact us at (407) 519-0984 or email LarryGrayson@gfmtf.com to schedule training. We offer flexible scheduling including daytime sessions for homeschool athletes. Visit gfmtraining.com to learn more about our programs.",
+            text: "Contact us at (689) 209-3956 or email LarryGrayson@gfmtf.com to schedule training. We offer flexible scheduling including daytime sessions for homeschool athletes. Visit gfmtraining.com to learn more about our programs.",
           },
         },
       ],

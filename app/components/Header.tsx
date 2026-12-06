@@ -51,7 +51,7 @@ export default function Header() {
               className="flex items-center gap-2 text-sm font-medium text-slate hover:text-ink"
             >
               <Phone size={16} />
-              <span className="mono">(407) 519-0984</span>
+              <span className="mono">(689) 209-3956</span>
             </a>
             <Link href="/#booking" className="btn btn-primary">
               Book Training
@@ -111,7 +111,7 @@ export default function Header() {
                   className="flex items-center gap-2 py-3 text-lg font-medium text-slate"
                 >
                   <Phone size={20} />
-                  <span className="mono">(407) 519-0984</span>
+                  <span className="mono">(689) 209-3956</span>
                 </a>
               </motion.div>
             </nav>

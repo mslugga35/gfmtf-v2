@@ -111,7 +111,7 @@ export default function Footer() {
                   className="flex items-center gap-2 text-sm hover:text-cream transition-colors"
                 >
                   <Phone size={14} />
-                  <span className="mono">(407) 519-0984</span>
+                  <span className="mono">(689) 209-3956</span>
                 </a>
               </li>
               <li>

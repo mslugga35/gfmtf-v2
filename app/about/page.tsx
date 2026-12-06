@@ -269,7 +269,7 @@ export default function AboutPage() {
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a href="tel:+14075190984" className="btn bg-white text-rust hover:bg-cream">
-                Call (407) 519-0984
+                Call (689) 209-3956
               </a>
               <Link href="/#programs" className="btn border-2 border-white text-white hover:bg-white hover:text-rust">
                 View Programs

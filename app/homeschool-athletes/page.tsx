@@ -40,7 +40,7 @@ const jsonLd = {
   provider: {
     "@type": "SportsActivityLocation",
     name: "GFM Training Academy",
-    telephone: "+1-407-519-0984",
+    telephone: "+1-689-209-3956",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Sanford",

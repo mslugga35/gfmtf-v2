@@ -8,7 +8,7 @@ const contactInfo = [
   {
     icon: Phone,
     label: "Phone",
-    value: "(407) 519-0984",
+    value: "(689) 209-3956",
     href: "tel:+14075190984",
   },
   {
@@ -159,7 +159,7 @@ export default function Contact() {
                 className="btn btn-primary w-full text-center"
               >
                 <Phone size={18} />
-                Call Now: (407) 519-0984
+                Call Now: (689) 209-3956
               </a>
 
               <p className="text-center text-sm text-slate mt-4">
