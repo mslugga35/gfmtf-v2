@@ -95,7 +95,7 @@ export default function HomeschoolHero() {
               transition={{ delay: 0.5 }}
               className="flex flex-wrap gap-4"
             >
-              <a href="tel:+14075190984" className="btn bg-white text-homeschool hover:bg-cream">
+              <a href="tel:+16892093956" className="btn bg-white text-homeschool hover:bg-cream">
                 Schedule Free Assessment
                 <ArrowRight size={18} />
               </a>

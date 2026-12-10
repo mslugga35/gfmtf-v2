@@ -31,7 +31,7 @@ export default function HomeschoolCTA() {
 
           {/* CTA Buttons */}
           <div className="flex flex-wrap justify-center gap-4 mb-12">
-            <a href="tel:+14075190984" className="btn btn-homeschool">
+            <a href="tel:+16892093956" className="btn btn-homeschool">
               <Phone size={18} />
               Call (689) 209-3956
             </a>
@@ -50,7 +50,7 @@ export default function HomeschoolCTA() {
               <Phone size={24} className="text-homeschool mx-auto mb-2" />
               <div className="text-sm text-slate mb-1">Call or Text</div>
               <a
-                href="tel:+14075190984"
+                href="tel:+16892093956"
                 className="text-lg font-semibold text-ink hover:text-homeschool transition-colors mono"
               >
                 (689) 209-3956

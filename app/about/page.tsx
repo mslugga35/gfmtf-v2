@@ -268,7 +268,7 @@ export default function AboutPage() {
               a coach who&apos;s been there—from high school standout to professional baseball.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
-              <a href="tel:+14075190984" className="btn bg-white text-rust hover:bg-cream">
+              <a href="tel:+16892093956" className="btn bg-white text-rust hover:bg-cream">
                 Call (689) 209-3956
               </a>
               <Link href="/#programs" className="btn border-2 border-white text-white hover:bg-white hover:text-rust">
