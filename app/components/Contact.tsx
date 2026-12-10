@@ -9,7 +9,7 @@ const contactInfo = [
     icon: Phone,
     label: "Phone",
     value: "(689) 209-3956",
-    href: "tel:+14075190984",
+    href: "tel:+16892093956",
   },
   {
     icon: Mail,
@@ -21,7 +21,7 @@ const contactInfo = [
     icon: MapPin,
     label: "Location",
     value: "Seminole County, FL — Contact for Details",
-    href: "tel:+14075190984",
+    href: "tel:+16892093956",
   },
 ];
 
@@ -130,7 +130,7 @@ export default function Contact() {
                 </Link>
 
                 <a
-                  href="tel:+14075190984"
+                  href="tel:+16892093956"
                   className="flex items-center justify-between p-4 bg-stone border border-charcoal hover:border-brass transition-colors group"
                 >
                   <div>
@@ -141,7 +141,7 @@ export default function Contact() {
                 </a>
 
                 <a
-                  href="tel:+14075190984"
+                  href="tel:+16892093956"
                   className="flex items-center justify-between p-4 bg-stone border border-charcoal hover:border-brass transition-colors group"
                 >
                   <div>
@@ -155,7 +155,7 @@ export default function Contact() {
 
               {/* Call CTA */}
               <a
-                href="tel:+14075190984"
+                href="tel:+16892093956"
                 className="btn btn-primary w-full text-center"
               >
                 <Phone size={18} />

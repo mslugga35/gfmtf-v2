@@ -47,7 +47,7 @@ export default function Header() {
           {/* Desktop CTA */}
           <div className="hidden md:flex items-center gap-4">
             <a
-              href="tel:+14075190984"
+              href="tel:+16892093956"
               className="flex items-center gap-2 text-sm font-medium text-slate hover:text-ink"
             >
               <Phone size={16} />
@@ -107,7 +107,7 @@ export default function Header() {
                 className="pt-4 border-t border-chalk"
               >
                 <a
-                  href="tel:+14075190984"
+                  href="tel:+16892093956"
                   className="flex items-center gap-2 py-3 text-lg font-medium text-slate"
                 >
                   <Phone size={20} />

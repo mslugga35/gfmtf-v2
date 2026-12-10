@@ -6,7 +6,7 @@ import Link from "next/link";
 export default function MobileStickyBar() {
   return (
     <div className="mobile-sticky-bar">
-      <a href="tel:+14075190984" className="btn btn-primary">
+      <a href="tel:+16892093956" className="btn btn-primary">
         <Phone size={18} />
         <span>Call Now</span>
       </a>
