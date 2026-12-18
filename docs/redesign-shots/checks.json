@@ -1,0 +1,98 @@
+[
+  {
+    "label": "before",
+    "vname": "desktop",
+    "pg": "/",
+    "noSideScroll": true,
+    "telLinks": [
+      "tel:+16892093956"
+    ],
+    "h1": "ELITE TRAINING STARTS HERE",
+    "seminoleHS": false,
+    "callVisibleAtFold": true
+  },
+  {
+    "label": "before",
+    "vname": "desktop",
+    "pg": "/about",
+    "noSideScroll": true,
+    "telLinks": [
+      "tel:+16892093956"
+    ],
+    "h1": "COACH LARRY GRAYSON",
+    "seminoleHS": false,
+    "callVisibleAtFold": true
+  },
+  {
+    "label": "before",
+    "vname": "phone",
+    "pg": "/",
+    "noSideScroll": true,
+    "telLinks": [
+      "tel:+16892093956"
+    ],
+    "h1": "ELITE TRAINING STARTS HERE",
+    "seminoleHS": false,
+    "callVisibleAtFold": true
+  },
+  {
+    "label": "before",
+    "vname": "phone",
+    "pg": "/about",
+    "noSideScroll": true,
+    "telLinks": [
+      "tel:+16892093956"
+    ],
+    "h1": "COACH LARRY GRAYSON",
+    "seminoleHS": false,
+    "callVisibleAtFold": true
+  },
+  {
+    "label": "after",
+    "vname": "desktop",
+    "pg": "/",
+    "noSideScroll": true,
+    "telLinks": [
+      "tel:+16892093956"
+    ],
+    "h1": "TRAIN WITH A FORMER PRO. PLAY LIKE ONE.",
+    "seminoleHS": true,
+    "callVisibleAtFold": true
+  },
+  {
+    "label": "after",
+    "vname": "desktop",
+    "pg": "/about",
+    "noSideScroll": true,
+    "telLinks": [
+      "tel:+16892093956"
+    ],
+    "h1": "COACH LARRY GRAYSON",
+    "seminoleHS": true,
+    "callVisibleAtFold": true
+  },
+  {
+    "label": "after",
+    "vname": "phone",
+    "pg": "/",
+    "noSideScroll": true,
+    "telLinks": [
+      "tel:+16892093956"
+    ],
+    "h1": "TRAIN WITH A FORMER PRO. PLAY LIKE ONE.",
+    "seminoleHS": true,
+    "callVisibleAtFold": true
+  },
+  {
+    "label": "after",
+    "vname": "phone",
+    "pg": "/about",
+    "noSideScroll": true,
+    "telLinks": [
+      "tel:+16892093956"
+    ],
+    "h1": "COACH LARRY GRAYSON",
+    "seminoleHS": true,
+    "callVisibleAtFold": true
+  }
+]
