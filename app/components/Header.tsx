@@ -17,13 +17,13 @@ export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-chalk">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-ink/95 backdrop-blur-sm border-b border-charcoal">
       <div className="container">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
-            <span className="text-2xl md:text-3xl font-display text-ink tracking-wide">
-              GFM TRAINING
+            <span className="text-2xl md:text-3xl font-display text-cream tracking-wide">
+              GFM <span className="text-rust">TRAINING</span>
             </span>
           </Link>
 
@@ -35,8 +35,8 @@ export default function Header() {
                 href={link.href}
                 className={`text-sm font-medium uppercase tracking-wider link-underline ${
                   link.label === "Homeschool Athletes"
-                    ? "text-homeschool"
-                    : "text-slate hover:text-ink"
+                    ? "text-brass"
+                    : "text-chalk hover:text-cream"
                 }`}
               >
                 {link.label}
@@ -48,20 +48,20 @@ export default function Header() {
           <div className="hidden md:flex items-center gap-4">
             <a
               href="tel:+16892093956"
-              className="flex items-center gap-2 text-sm font-medium text-slate hover:text-ink"
+              className="flex items-center gap-2 text-sm font-medium text-chalk hover:text-cream"
             >
               <Phone size={16} />
               <span className="mono">(689) 209-3956</span>
             </a>
-            <Link href="/#booking" className="btn btn-primary">
-              Book Training
-            </Link>
+            <a href="tel:+16892093956" className="btn btn-primary">
+              Call Now
+            </a>
           </div>
 
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 text-ink"
+            className="md:hidden p-2 text-cream"
             aria-label="Toggle menu"
             aria-expanded={isOpen}
           >
@@ -77,7 +77,7 @@ export default function Header() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-white border-t border-chalk"
+            className="md:hidden bg-ink border-t border-charcoal"
           >
             <nav aria-label="Mobile navigation" className="container py-4 flex flex-col gap-2">
               {navLinks.map((link, index) => (
@@ -92,8 +92,8 @@ export default function Header() {
                     onClick={() => setIsOpen(false)}
                     className={`block py-3 text-lg font-medium ${
                       link.label === "Homeschool Athletes"
-                        ? "text-homeschool"
-                        : "text-ink"
+                        ? "text-brass"
+                        : "text-cream"
                     }`}
                   >
                     {link.label}
@@ -104,11 +104,11 @@ export default function Header() {
                 initial={{ opacity: 0, x: -20 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: navLinks.length * 0.05 }}
-                className="pt-4 border-t border-chalk"
+                className="pt-4 border-t border-charcoal"
               >
                 <a
                   href="tel:+16892093956"
-                  className="flex items-center gap-2 py-3 text-lg font-medium text-slate"
+                  className="flex items-center gap-2 py-3 text-lg font-medium text-chalk"
                 >
                   <Phone size={20} />
                   <span className="mono">(689) 209-3956</span>

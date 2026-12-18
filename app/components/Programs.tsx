@@ -179,7 +179,7 @@ export default function Programs() {
         {/* Section Header */}
         <div className="max-w-3xl mb-16">
           <div className="divider mb-6" />
-          <h2 className="text-[var(--text-section)] text-ink mb-4">
+          <h2 className="text-[length:var(--text-section)] text-ink mb-4">
             Training Programs
           </h2>
           <p className="text-lg text-slate">
@@ -203,7 +203,7 @@ export default function Programs() {
                     <GraduationCap size={28} className="text-homeschool" />
                   </div>
                   <div>
-                    <h3 className="text-[var(--text-card)] font-display text-ink">
+                    <h3 className="text-[length:var(--text-card)] font-display text-ink">
                       {featured.title}
                     </h3>
                     <p className="text-sm text-homeschool font-medium">
@@ -260,7 +260,7 @@ export default function Programs() {
                   </div>
                 </div>
 
-                <h3 className="text-[var(--text-card)] font-display text-cream mb-1">
+                <h3 className="text-[length:var(--text-card)] font-display text-cream mb-1">
                   {program.title}
                 </h3>
                 <p className="text-sm text-brass font-medium mb-3">
@@ -314,7 +314,7 @@ export default function Programs() {
                   </div>
                 </div>
 
-                <h3 className="text-[var(--text-card)] font-display text-ink mb-1">
+                <h3 className="text-[length:var(--text-card)] font-display text-ink mb-1">
                   {program.title}
                 </h3>
                 <p className="text-sm text-brass font-medium mb-3">

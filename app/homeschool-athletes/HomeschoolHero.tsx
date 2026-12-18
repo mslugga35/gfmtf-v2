@@ -37,7 +37,7 @@ export default function HomeschoolHero() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1 }}
-              className="text-[var(--text-hero)] leading-[0.9] text-white mb-6"
+              className="text-[length:var(--text-hero)] leading-[0.9] text-white mb-6"
             >
               DAYTIME TRAINING
               <br />

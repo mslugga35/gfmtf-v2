@@ -108,11 +108,14 @@ export default function AboutPage() {
               {/* Bio */}
               <div>
                 <div className="divider mb-6" />
-                <h1 className="text-[var(--text-display)] text-cream mb-2">
+                <h1 className="text-[length:var(--text-display)] text-cream mb-2">
                   COACH LARRY GRAYSON
                 </h1>
                 <p className="text-xl text-brass font-medium mb-6">
                   Head Coach & Founder | GFM Training Academy
+                </p>
+                <p className="text-cream font-medium mb-6">
+                  Head Coach, Seminole High School · Sanford, FL
                 </p>
                 <div className="space-y-4 text-slate mb-8">
                   <p>
@@ -155,7 +158,7 @@ export default function AboutPage() {
           <div className="container">
             <div className="max-w-3xl mb-12">
               <div className="divider mb-6" />
-              <h2 className="text-[var(--text-section)] text-ink mb-4">
+              <h2 className="text-[length:var(--text-section)] text-ink mb-4">
                 CREDENTIALS & CAREER
               </h2>
             </div>
@@ -194,7 +197,7 @@ export default function AboutPage() {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div>
                 <div className="divider mb-6" />
-                <h2 className="text-[var(--text-section)] text-cream mb-4">
+                <h2 className="text-[length:var(--text-section)] text-cream mb-4">
                   TRAINING SPECIALTIES
                 </h2>
                 <p className="text-slate mb-8">
@@ -235,7 +238,7 @@ export default function AboutPage() {
           <div className="container">
             <div className="max-w-3xl mx-auto text-center">
               <MapPin size={32} className="text-brass mx-auto mb-4" />
-              <h2 className="text-[var(--text-section)] text-ink mb-4">
+              <h2 className="text-[length:var(--text-section)] text-ink mb-4">
                 SEMINOLE COUNTY NATIVE
               </h2>
               <p className="text-lg text-slate mb-8">
@@ -260,7 +263,7 @@ export default function AboutPage() {
         {/* CTA */}
         <section className="py-16 bg-rust">
           <div className="container text-center">
-            <h2 className="text-[var(--text-section)] text-white mb-4">
+            <h2 className="text-[length:var(--text-section)] text-white mb-4">
               TRAIN WITH COACH LARRY
             </h2>
             <p className="text-white/80 mb-8 max-w-xl mx-auto">

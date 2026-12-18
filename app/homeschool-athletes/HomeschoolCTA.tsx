@@ -20,7 +20,7 @@ export default function HomeschoolCTA() {
             </span>
           </div>
 
-          <h2 className="text-[var(--text-section)] text-ink mb-4">
+          <h2 className="text-[length:var(--text-section)] text-ink mb-4">
             FREE ASSESSMENT FOR NEW ATHLETES
           </h2>
           <p className="text-lg text-slate max-w-2xl mx-auto mb-8">

@@ -22,8 +22,8 @@ const highlights = [
   },
   {
     icon: Calendar,
-    label: "Oviedo HS",
-    description: "County Player of the Year",
+    label: "Seminole HS",
+    description: "Head Coach, Sanford FL",
   },
 ];
 
@@ -68,7 +68,7 @@ export default function Coach() {
             viewport={{ once: true }}
           >
             <div className="divider mb-6" />
-            <h2 className="text-[var(--text-section)] text-cream mb-4">
+            <h2 className="text-[length:var(--text-section)] text-cream mb-4">
               COACH LARRY GRAYSON
             </h2>
             <p className="text-xl text-brass font-medium mb-6">
@@ -76,6 +76,10 @@ export default function Coach() {
             </p>
 
             <div className="space-y-4 text-slate mb-8">
+              <p>
+                Today Coach Larry is the <span className="text-brass font-semibold">head coach at Seminole High School in Sanford, FL</span>,
+                and he runs GFM Training for athletes across Seminole County.
+              </p>
               <p>
                 <span className="text-brass font-semibold">2x MLB Draft pick</span> (Oakland A&apos;s 2000, Texas Rangers 2002)
                 and <span className="text-brass font-semibold">Oviedo High School County Player of the Year</span>.

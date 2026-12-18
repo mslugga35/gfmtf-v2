@@ -60,7 +60,7 @@ export default function HomeschoolSchedule() {
             viewport={{ once: true }}
           >
             <div className="divider bg-homeschool-light mb-6" />
-            <h2 className="text-[var(--text-section)] text-cream mb-4">
+            <h2 className="text-[length:var(--text-section)] text-cream mb-4">
               DAYTIME TRAINING SCHEDULE
             </h2>
             <p className="text-slate mb-8">

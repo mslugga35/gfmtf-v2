@@ -43,7 +43,7 @@ export default function Contact() {
             viewport={{ once: true }}
           >
             <div className="divider mb-6" />
-            <h2 className="text-[var(--text-section)] text-ink mb-4">
+            <h2 className="text-[length:var(--text-section)] text-ink mb-4">
               GET STARTED TODAY
             </h2>
             <p className="text-lg text-slate mb-8">
