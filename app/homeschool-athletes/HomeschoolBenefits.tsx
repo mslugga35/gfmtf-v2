@@ -71,7 +71,7 @@ export default function HomeschoolBenefits() {
         {/* Section Header */}
         <div className="max-w-3xl mb-16">
           <div className="divider mb-6" />
-          <h2 className="text-[var(--text-section)] text-ink mb-4">
+          <h2 className="text-[length:var(--text-section)] text-ink mb-4">
             WHY HOMESCHOOL FAMILIES CHOOSE US
           </h2>
           <p className="text-lg text-slate">

@@ -1,7 +1,6 @@
 "use client";
 
-import { Phone, Calendar } from "lucide-react";
-import Link from "next/link";
+import { Phone, MessageSquare } from "lucide-react";
 
 export default function MobileStickyBar() {
   return (
@@ -10,10 +9,10 @@ export default function MobileStickyBar() {
         <Phone size={18} />
         <span>Call Now</span>
       </a>
-      <Link href="/#booking" className="btn btn-secondary">
-        <Calendar size={18} />
-        <span>Book</span>
-      </Link>
+      <a href="sms:+16892093956" className="btn btn-ghost">
+        <MessageSquare size={18} />
+        <span>Text</span>
+      </a>
     </div>
   );
 }
