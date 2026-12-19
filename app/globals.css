@@ -395,3 +395,6 @@ img[data-loading="true"] {
   border-color: var(--brass);
   color: var(--brass);
 }
+@utility bg-ink {
+    background-color: var(--ink);
+}
