@@ -198,6 +198,13 @@ h1, h2, h3, .display {
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
 }
 
+/* Dark card variant. Unlayered like .card, so it beats .card (and .card:hover) instead of
+   losing to a layered Tailwind utility such as bg-ink. */
+.card.card-ink,
+.card.card-ink:hover {
+  background: var(--ink);
+}
+
 /* Featured Card (Homeschool) */
 .card-featured {
   border: 2px solid var(--homeschool);
