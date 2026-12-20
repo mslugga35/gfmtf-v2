@@ -252,7 +252,7 @@ export default function Programs() {
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                className="card bg-ink text-cream group"
+                className="card card-ink text-cream group"
               >
                 <div className="flex items-start justify-between mb-4">
                   <div className="p-3 bg-brass/20 rounded-sm">
